@@ -1,0 +1,12 @@
+# Vivado generated project files
+/vivado/
+.Xil/
+
+# Logs and temporary files
+*.log
+*.jou
+*.str
+
+# Simulation outputs
+*.vcd
+*.wdb
